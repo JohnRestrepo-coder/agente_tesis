@@ -1,0 +1,21 @@
+# Temporary Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
